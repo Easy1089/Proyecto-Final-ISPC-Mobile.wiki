@@ -12,7 +12,7 @@ Topic | Description
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
 [Sprint 3](./06-Sprint3) | Resumen de lo realizado en el Sprint 3
 [Daily](./07-Daily)| Resumen de Daily
-[Retro](./08-Retro)| Retrospectiva de los Sprint 0, 1,2,3 y 4
+[Retro](./08-Retro)| Retrospectiva de los Sprint 0,1,2,3
 [Releases](./09-Retro)| Releases 
 [Proyecto](./10-Proyecto)| Proyecto Kanban
 [Video](./11-Video)| Video grupal
