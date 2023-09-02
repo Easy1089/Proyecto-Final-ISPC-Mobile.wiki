@@ -15,4 +15,5 @@ Topic | Description
 [Retro](./08-Retro)| Retrospectiva de los Sprint 0,1,2,3
 [Releases](./09-Retro)| Releases 
 [Proyecto](./10-Proyecto)| Proyecto Kanban
-[Video](./11-Video)| Video grupal
+[Proyecto](./11-Product Backlog)| Product Backlog
+[Video](./12-Video)| Video grupal
