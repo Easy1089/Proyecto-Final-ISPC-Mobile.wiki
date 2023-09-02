@@ -1,4 +1,5 @@
-Sprint 0
+# Sprint 0
+
 Sprint goal ya definido: Generar la documentacion que respalde el desarrollo del proyecto.
 
 “¿Qué podemos hacer en esta iteración?”. Definir product backlog. Generar historias de usuario acordes a cada sprint del proyecto, es decir lo que es front end y backend por separado. Crear tablero Kanban para generar las tareas que seran desarrolladas por el equipo en cada sprint. Subir documentacion solicitada del proyecto al repositorio de Github del proyecto y generar la wiki con las ceremonias de scrum solicitadas.
