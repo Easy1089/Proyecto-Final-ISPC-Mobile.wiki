@@ -1,4 +1,4 @@
-**# Sprint 0 * Fecha Inicio = 28/08/2023 - Fecha de Fin = 01/09/2023**
+**# Sprint 0 * Fecha Inicio = 28/08/2023 - Fecha de Fin = 05/09/2023**
 
 **Sprint goal: Generar la documentacion para el proyecto solicitado**
 
