@@ -14,5 +14,4 @@ Topic | Description
 [Retro](./08-Retro)| Retrospectiva de los Sprint 0,1,2
 [Releases](./09-Retro)| Releases 
 [Proyecto](./10-Proyecto)| Proyecto Kanban
-[IEE830](./11-IEEE830)| Documento IEE830
 [Video](./12-Video)| Video grupal
