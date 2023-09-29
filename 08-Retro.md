@@ -12,7 +12,15 @@ Este sprint se cierra dos dias antes de la fecha estipulada de entrega.
 
 # Sprint 1
 
-**Fecha Inicio = //2023 - Fecha de Fin = //2023**
+**Fecha Inicio = 25/09/2023 - Fecha de Fin = 01/10/2023**
+
+Nuevamente la actualizacion sobre la marcha de los requisitos del proyectos, hicieron replantear en principio el diseño de Figma que se 
+consideraba como el unico para el proyecto, siendo el proyecto desarrollado en Android con navegabilidad el desarrollado a tiempos records antes
+del cierre del sprint.
+Se realizaron varias reuniones semanales para ajustar detalles en cuanto organizacion de tareas y que se debia realizar.
+En general la dinamica del grupo es muy buena ya que existe comunicacion con todos los miembros del mismo.
+La direccion general de tareas y actualizacion de las mismas mas el mergeo de los cambios al repositorio es tarea unica del Scrum Master designado, 
+para evitar confusiones en el proceso de desarrollo del proyecto. 
 
 
 
