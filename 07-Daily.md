@@ -17,12 +17,22 @@ Organización de la operatoria de subida de Código del proyecto a Github
 
 # Sprint 1
 
-**Fecha Inicio = //2023 - Fecha de Fin = //2023**
+**Fecha Inicio = 25/09/2023 - Fecha de Fin = 01/10/2023**
 
 _**Daily 1:**_
 
+Actualizacion de documentacion del proyecto
+Generación de tasks relacionadads con el actual sprint
+Organización de la operatoria de subida de Código del proyecto a Github una vez realizadas las Activities del desarrollo en Android Studio.
+Generacion de diseño en Figma para poder tener una guia del desarrollo de las Activities planteadas.
 
 _**Daily 2:**_
+
+Distribucion de task a cada integrante del grupo, dos Activites por persona para diseñar y realizar navegabilidad.
+Correcion de errores del desarrollo del proyecto en Android studio durante el trabajo grupal.
+Actualizacion de tareas en proyecto Kanban.
+
+
 
 # Sprint 2
 
