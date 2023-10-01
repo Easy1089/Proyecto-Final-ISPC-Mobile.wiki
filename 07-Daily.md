@@ -31,6 +31,8 @@ _**Daily 2:**_
 Distribucion de task a cada integrante del grupo, dos Activites por persona para diseñar y realizar navegabilidad.
 Correcion de errores del desarrollo del proyecto en Android studio durante el trabajo grupal.
 Actualizacion de tareas en proyecto Kanban.
+Realizacion del video de 5 min con explicacion del proyecto.
+Depuracion de errores de codigo durante el mergeo del mismo al repositorio remoto.
 
 
 
