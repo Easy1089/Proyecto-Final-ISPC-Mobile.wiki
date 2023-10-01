@@ -19,8 +19,7 @@ consideraba como el unico para el proyecto, siendo el proyecto desarrollado en A
 del cierre del sprint.
 Se realizaron varias reuniones semanales para ajustar detalles en cuanto organizacion de tareas y que se debia realizar.
 En general la dinamica del grupo es muy buena ya que existe comunicacion con todos los miembros del mismo.
-La direccion general de tareas y actualizacion de las mismas mas el mergeo de los cambios al repositorio es tarea unica del Scrum Master designado, 
-para evitar confusiones en el proceso de desarrollo del proyecto. En la parte final del proceso de mergeo al repositorio se designaron dos code reviewers para corroborar que el proyecto estuviera funcionando de manera correcta.  
+La direccion general de tareas y actualizacion de las mismas mas el mergeo de los cambios al repositorio es tarea unica del Scrum Master designado,mas la actualizacion de la documentacion vigente para evitar confusiones en el proceso de desarrollo del proyecto. En la parte final del proceso de mergeo al repositorio se designaron dos code reviewers para corroborar que el proyecto estuviera funcionando de manera correcta.  
 
 
 
