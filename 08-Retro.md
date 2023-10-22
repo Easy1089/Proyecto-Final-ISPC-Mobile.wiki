@@ -24,4 +24,4 @@ Este sprint se cierra 1 dia antes de la fecha estipulada de entrega.
 
 # Sprint 2
 
-**Fecha Inicio = //2023 - Fecha de Fin = //2023**
+**Fecha Inicio = 23/10/2023 - Fecha de Fin = 29/10/2023**
