@@ -38,9 +38,12 @@ Depuracion de errores de codigo durante el mergeo del mismo al repositorio remot
 
 # Sprint 2
 
-**Fecha Inicio = //2023 - Fecha de Fin = //2023**
+**Fecha Inicio = 23/10/2023 - Fecha de Fin = 29/10/2023**
 
 _**Daily 1:**_
+Actualizacion de documentacion del proyecto Generación de tasks relacionadads con el actual sprint.
+Organización de la operatoria de subida de Código del proyecto a Github una vez realizadas las Activities del desarrollo en Android Studio. 
+Generacion de script para conexion a la base de datos y base de datos a utilizar en el mismo.
 
 
 _**Daily 2:**_
