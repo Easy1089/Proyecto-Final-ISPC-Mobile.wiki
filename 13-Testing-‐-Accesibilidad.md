@@ -3,3 +3,4 @@ Incorporar Evidencias de Testing: [Casos de Prueba](https://docs.google.com/docu
 Accesibilidad del Sistema de Gestion de Stock: [Accesibilidad](https://drive.google.com/file/d/1ZM_FOEzH-Juy8Xd4mJXXLQBYwrg8BS1T/view?usp=sharing)
 
 Casos de Pruebas : [5 Casos de Pruebas Testing](https://drive.google.com/file/d/1aDLw2JFxVQbWYdnH2wNT9NdHOkj561CD/view)
+Extension .side de Selenium para revisar los casos de prueba: [Extension .side Selenium](https://drive.google.com/file/d/1KmxOcZr85My961BAHD6vnc6SLqjzK5hz/view)
