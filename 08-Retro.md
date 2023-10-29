@@ -31,7 +31,13 @@ Buena comunicacion grupal que sigue persistiendo.
 Se realizo la correcion de documentacion sugerida por la docente.
 En la parte final del proceso de mergeo, se rompio el codigo varias veces haciendo mas dificultosa la funcionalidad de la aplicacion.
 Melisa Apaz, estuvo a cargo de la correccion de errores y dando soporte a la mayoria del grupo en cuanto a temas de codificacion y diseño.
+Mateo antunez, estuvo a cargo de la realizacion de los videos para las diferentes evidencias de accesibilidad y testing como el video grupal demo, en la parte de testing fue asistido por Andrea Caligiuri y Priscila Teruel.
+El grupo se dividio en dos ramas para llevar a cabo la programacion de la aplicacion: 
+* Rama usuarios :  Natalin Acuña, Andrea Caligiuri, Maximiliano Veron, Priscila Teruel. Incluyendo Contacto y Acerca de:  Mateo Antunez, Fabiola Benitez.
+* Rama Productos: Melisa Apaz, Marcelo Apaz, Salvador Beron, Emiliano Guazzetti, Fabiola Benitez
 Este sprint se cierra hoy en la fecha estipulada de entrega.
+
+
 
 
 
