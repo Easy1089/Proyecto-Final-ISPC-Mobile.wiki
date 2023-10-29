@@ -1,3 +1,5 @@
+![imagenlemone](https://github.com/Easy1089/Proyecto-Final-ISPC-Mobile/assets/33188283/cf3bc41e-2018-46a8-b07f-a5afa7de4239)
+
 **## Personal involucrado**
 
 * Fabiola Benitez: Scrum Master, Analista, diseñador y programador
