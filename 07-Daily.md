@@ -48,3 +48,12 @@ Generacion de script para conexion a la base de datos y base de datos a utilizar
 
 
 _**Daily 2:**_
+
+Distribucion de tareas para tomar diferentes secciones del aplicativo.
+Actualizacion de documentacion del proyecto.
+Generacion de task relacionadas con el sprint y asignaciones.
+Correcciones de documentacion realizadas.
+Generacion de evidencias para testing.
+Generacion de apk.
+Implementacion de validacion de usuarios.
+Realizacion de video grupal con demo final.
