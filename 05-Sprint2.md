@@ -11,4 +11,4 @@ Sprint goal: Creacion del proyecto funcional con CRUD, autentificacion de usuari
 
 * TESTING: 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
 
-Tener en cuenta que debe estar en rama main. con las siguientes carpetas: Documentación, App (nombre de la app con con java) y un zip/apk de la aplicación, y readme.md
+
