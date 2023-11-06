@@ -17,7 +17,7 @@ Topic | Description
 [Proyecto](./10-Proyecto)| Proyecto Kanban
 [IEE830](./10-IEE830)| Documento IEE30
 [Video](./12-Video)| Video grupal
-[Testing-Accesibilidad](./13-Testing-Accesibilidad)| Documentos Evidencias
+[Testing](./13-Testing-Accesibilidad)| Documentos Evidencias
 
 
 
